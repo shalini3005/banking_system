@@ -1,0 +1,14 @@
+[
+    {
+        "account_no": 123456789,
+        "name": "shalini",
+        "balance": 3890.0,
+        "transactions": [
+            "Account created with \u20b93000.0",
+            "Deposited \u20b9500.0",
+            "Withdrawn \u20b910.0",
+            "Deposited \u20b9600.0",
+            "Withdrawn \u20b9200.0"
+        ]
+    }
+]
